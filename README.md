@@ -1,6 +1,6 @@
-# Saily Coupon Code (December 2026)
+# Saily Coupon Code (January 2027)
 
-**Updated 27 December 2026: the current Saily coupon code is ROAMEASY5.**
+**Updated 2 January 2027: the current Saily coupon code is ROAMEASY5.**
 
 Saily sells travel eSIMs: mobile data for a trip, without swapping the SIM card. The code takes **$5 off a first plan**. You type it at checkout. There is no link that adds it for you.
 
@@ -17,23 +17,16 @@ Tried in Saily's checkout on 27 December 2026, up to the payment step:
 | Japan, 5 GB | $10.99 | $5.99 |
 | Mexico, 10 GB | $23.99 | $18.99 |
 
-## When Saily's own code is better
+## Good to know before you pay
 
-Saily publishes PackSaily15 for 15% off. Fifteen percent beats $5 once the plan costs more than about $33.
-
-| Plan price | ROAMEASY5 | PackSaily15 |
-|---|---|---|
-| $10 | $5.00 off | $1.50 off |
-| $20 | $5.00 off | $3.00 off |
-| $33.33 | $5.00 off | $5.00 off |
-| $50 | $5.00 off | $7.50 off |
+The saving is a flat $5, so it counts most on small and medium plans. Above about $33, a percentage offer on saily.com can take off more, and Saily accepts only one code per order.
 
 | Detail | Value |
 |---|---|
 | Who can use it | People buying from Saily for the first time |
 | Smallest plan | About $5.50 |
 | Codes per order | One |
-| Last checked | 27 December 2026 |
+| Last checked | 2 January 2027 |
 
 ## How to use it
 
@@ -49,7 +42,7 @@ Saily publishes PackSaily15 for 15% off. Fifteen percent beats $5 once the plan 
 Usually the plan is under about $5.50, or the account has bought from Saily before. Going up one size fixes the first one.
 
 **Can I use two codes?**
-Not on one order. After the first purchase, Saily's own codes can still be used once each.
+Not on one order. Use the one that takes off the most.
 
 **Can I get a refund?**
 Saily's help center says 30 days, as long as the eSIM hasn't been installed or used.
